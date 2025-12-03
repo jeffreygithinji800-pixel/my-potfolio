@@ -1,0 +1,88 @@
+/* 1. Selector */
+h1 {
+/* 2. Declaration Block (Property: Value;) */
+color: blue;
+font-size: 48px;
+text-align:center;
+ }
+ /* 1. Default (Light Mode) Styles */
+body {
+background-color: #f0f0f0; /* Very light gray */
+color: #1a1a1a; /* Dark text */
+transition: background-color 0.5s, color 0.5s; /* Smooth visual transition */
+}
+/* 2. Dark Mode Overrides (Only applies when the .dark-mode class is added) */
+.dark-mode {
+background-color: #1a1a1a; /* Very dark gray */
+color: #f0f0f0; /* Light text */
+}
+/* 3. Apply overrides to children as well */
+.dark-mode h1, .dark-mode h2 {
+color: #99FFFF; /* Bright accent color for headings */
+}
+
+
+.red {
+
+	color:red;
+}
+#green {
+	colour:green; 
+	}
+body {
+background-colour: #f4f4f4;
+font-family:"Montserrat" ;
+background-image: url('download.img')
+ }
+ p{
+ 	
+ 	 padding: 40px;
+ }
+#main-content{
+	margin:20px auto;
+}
+
+
+
+
+ nav ul li a {
+ 	display:inline-block;
+
+}
+nav ul li {
+	display:inline-block;
+	padding:10px 15px;
+}
+nav ul li:hover {
+	colour:#333;
+}
+
+.left-column {
+	float: left;
+	width: 35%;
+	padding: 20px;
+
+.right-column {
+		float: right;
+		width: 60%;
+		padding: 20px;
+
+	}
+a {
+text-decoration:none;
+colour:#F6B30B;	
+a :hover {
+	colour:red;
+	font-weight:bold;
+}
+.download-button {
+	display:inline-block;
+	background-colour:4A90E2;
+	colour:white;
+	padding:10px 20px;
+	border-radius:5px;
+	cursor:pointer;
+}
+.download-button:hover {
+	background-colour:#3870b9;
+}
